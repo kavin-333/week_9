@@ -10,6 +10,7 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
+  base: "week_9",
   resolve: {
     alias: {
       // Alias @ to the src directory
